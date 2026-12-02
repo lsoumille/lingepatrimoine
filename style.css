@@ -549,6 +549,53 @@ section .text-muted {
 }
 
 /* ===================================
+   Formules (offres) — contenu toujours visible, pas d'overlay
+   =================================== */
+.offer-card {
+    position: relative;
+}
+
+/* Badge posé sur le bord haut de la carte : n'influe pas sur l'alignement des icônes */
+.offer-badge {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    white-space: nowrap;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    background: var(--color-primary);
+    color: var(--color-white);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.offer-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.offer-list li {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 0.5rem;
+}
+
+.offer-price {
+    font-family: var(--font-heading);
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+.offer-price span {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--color-muted);
+}
+
+/* ===================================
    Service Cards V2 — Overlay Reveal (uniform card style)
    =================================== */
 
