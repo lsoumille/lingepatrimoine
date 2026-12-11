@@ -1,10 +1,37 @@
 # robots.txt for L'Ingé Patrimoine
 User-agent: *
 Allow: /
-Disallow: /logo/
+
+# Moteurs de recherche et assistants IA : accès explicitement autorisé
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
 
 # Sitemap location
 Sitemap: https://lingepatrimoine.fr/sitemap.xml
-
-# Crawl-delay for polite crawlers
-Crawl-delay: 1
